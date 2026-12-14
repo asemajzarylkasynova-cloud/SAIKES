@@ -1,0 +1,7 @@
+#job-location[hidden],#job-place-map[hidden],#job-place-clear[hidden],#job-place-status[hidden]{display:none}
+.place-actions{display:flex;flex-wrap:wrap;gap:.4rem;margin-block:.5rem}
+.place-actions button{min-height:42px}
+#job-place-map{border-radius:12px;overflow:hidden;min-width:0;border:1px solid #b0afd28c}
+#job-place-map iframe{display:block;border:0;width:100%;height:400px}
+#job-place-status{margin:.55rem 0 0}
+@media(max-width:520px){#job-place-map iframe{height:360px}}

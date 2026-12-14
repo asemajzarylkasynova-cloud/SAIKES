@@ -1,0 +1,76 @@
+.resume-page{display:grid;gap:16px;padding:26px 0;line-height:1.55}
+.resume-lead,.resume-card{padding:clamp(18px,4vw,33px);border:1px solid var(--border);border-radius:23px;background:var(--panel);box-shadow:var(--shadow);min-width:0}
+.resume-lead{background:linear-gradient(112deg,var(--panel) 8%,var(--panel-alt) 100%);position:relative;overflow:hidden}
+.resume-lead h1{font-size:clamp(2rem,5.5vw,3.65rem);margin:.1em 0;line-height:1.03;letter-spacing:-.055em}
+.resume-card h2{margin:.12em 0 .25em;font-size:clamp(1.35rem,3vw,1.75rem);letter-spacing:-.027em}
+.resume-card h3{margin-bottom:.4em}
+.resume-card p,.resume-lead p{max-width:69ch;color:var(--muted)}
+.resume-lead .kicker,.resume-card .kicker{color:var(--link)}
+.resume-grid,.resume-fields{display:grid;grid-template-columns:1.45fr 1fr;gap:16px;align-items:start}
+.resume-fields{grid-template-columns:1fr 1fr}
+.resume-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}
+.resume-actions form{margin:0}.resume-actions a{display:inline-flex;align-items:center;text-decoration:none}
+.resume-page .primary,.resume-page .outline{font-size:.93rem}
+.resume-page .editor-form{display:grid;gap:8px;margin-top:14px}
+.resume-page .editor-form textarea,.resume-page .editor-form input[type=file],.resume-page .editor-form label:has(input[type=checkbox]),.resume-inline select{width:100%;padding:.7rem;border:1px solid var(--border);border-radius:10px;background:var(--panel-alt);color:var(--ink);font:inherit}
+.resume-page .editor-form textarea:focus,.resume-page .editor-form input[type=file]:focus{outline:2px solid var(--focus);outline-offset:2px}
+.resume-page textarea{resize:vertical}
+.resume-page .editor-form label{font-size:.94rem;font-weight:750}
+.resume-page .editor-form label.resume-check{width:auto;display:flex;align-items:start;gap:.65em;font-weight:500;padding:.8em}
+.resume-check input{margin-top:.3em}
+.resume-page .editor-form label.resume-inline{display:flex;align-items:center;gap:8px}
+.resume-inline select{width:auto;padding:.25em}
+.resume-page .editor-form p.muted{font-size:.88rem;margin:.18em 0}
+.resume-page .editor-form button[type=submit]{justify-self:start}
+.resume-notice,.resume-prompts{padding:12px 15px;background:var(--badge);color:var(--badge-ink);border-radius:14px}
+.resume-notice p,.resume-prompts p{color:inherit;margin:.25em 0}
+.resume-error{background:var(--bad-bg);color:var(--bad)}
+.resume-prompts{margin:14px 0;background:var(--panel-alt);color:var(--ink)}
+.resume-prompts ul{margin:.3em 0;padding-inline-start:19px}
+.resume-prompts h3{margin:.2em 0;font-size:1.03rem}
+.resume-file-row,.resume-separate{border-top:1px solid var(--line);padding-top:12px;margin-top:16px;overflow-wrap:anywhere}
+.resume-shares{list-style:none;padding:0;margin:12px 0 0}
+.resume-shares li{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.resume-shares li span{display:block;color:var(--muted);font-size:.92rem}
+.resume-shares li button{text-align:left}
+.resume-text{white-space:pre-wrap;overflow-wrap:anywhere}
+.resume-page #resume-mic[aria-pressed=true]{background:var(--bad-bg);color:var(--bad)}
+.resume-page #resume-mic-status:empty{display:none}
+.resume-page #resume-access,.resume-page #edit-resume,.resume-page #resume-file{scroll-margin-top:100px}
+@media(max-width:730px){.resume-grid,.resume-fields{grid-template-columns:1fr}.resume-page{padding-top:16px}.resume-shares li{align-items:flex-start}}
+@media print{header,footer,.resume-lead,.resume-page .resume-actions{display:none!important}.resume-page,.resume-employer-print{display:block!important;background:white!important;color:black!important;border:0;box-shadow:none;padding:0}.resume-employer-print p{color:black}.resume-employer-print section{break-inside:avoid}}
+
+/* The rendered résumé is a light document in either app theme, like its PDF. */
+.resume-photo-card{display:grid;grid-template-columns:118px 1fr;align-items:start;gap:clamp(15px,3vw,28px)}
+.resume-photo-tile{display:grid;place-items:center;width:118px;height:118px;border-radius:18px;overflow:hidden;background:var(--panel-alt);color:var(--link);border:1px solid var(--border)}
+.resume-photo-tile img{width:100%;height:100%;object-fit:cover}
+.resume-photo-upload input[type=file]{max-width:100%;min-width:0;font:inherit}
+.resume-photo-upload input[type=file]::file-selector-button{font:inherit;padding:7px;border:1px solid var(--border);border-radius:7px;background:var(--panel-alt);color:var(--ink);margin-inline-end:8px}
+.resume-photo-visibility{display:flex;flex-wrap:wrap;gap:12px;margin-top:15px}
+.resume-photo-visibility label{display:inline-flex;align-items:baseline;gap:6px;margin:0 8px 8px 0}
+.resume-photo-visibility input{accent-color:var(--accent)}
+.resume-document{border:1px solid #dae2e9;border-radius:14px;overflow:hidden;color:#1b2639;background:#fff;max-width:780px;margin:0 auto}
+.resume-doc-head{background:#192338;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:clamp(14px,4vw,36px);padding:clamp(22px,4vw,37px);border-left:5px solid #7bccbb}
+.resume-doc-head h2{font-size:clamp(1.8rem,5vw,3rem);line-height:1.05;letter-spacing:-.045em;overflow-wrap:anywhere;margin:.12em 0}
+.resume-doc-head .resume-doc-logo{color:#a3e0d2;font-weight:800;font-size:.75rem;letter-spacing:.23em;margin:0 0 13px}
+.resume-doc-head .resume-doc-role{color:#cadde9;margin:10px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.resume-doc-head img{width:clamp(62px,18vw,110px);height:auto;aspect-ratio:1;object-fit:cover;flex:none;border-radius:13px;border:2px solid #cbdde3}
+.resume-doc-body{padding:clamp(18px,4vw,35px)}
+.resume-doc-body section{border-top:1px solid #d8e1e9;padding:16px 0 5px}
+.resume-doc-body h3{color:#235b53;margin:0 0 5px;font-size:1.1rem}
+.resume-doc-body p{color:#223148;margin:0;max-width:none;overflow-wrap:anywhere}
+@media(max-width:540px){.resume-photo-card{grid-template-columns:1fr}.resume-photo-tile{width:86px;height:86px}}
+@media print{.resume-document{border:0;border-radius:0}.resume-doc-head{print-color-adjust:exact;-webkit-print-color-adjust:exact}.resume-doc-head p{color:inherit}.resume-doc-body{padding-top:12px}}
+/* Prevent long translations and native file inputs from widening iPhone's layout viewport. */
+@media(max-width:780px){
+ .resume-page,.resume-grid,.resume-fields,.resume-page .editor-form{grid-template-columns:minmax(0,1fr)}
+ .resume-page .resume-card,.resume-page .editor-form>*{min-width:0}
+ .resume-page textarea,.resume-page input[type=file]{min-width:0;max-width:100%}
+ .resume-page :is(h1,h2,h3,button,label){overflow-wrap:break-word}
+ .resume-actions form{max-width:100%}
+}
+@media(max-width:540px){
+ .resume-photo-card{grid-template-columns:minmax(0,1fr)}
+ .resume-photo-card>div,.resume-photo-upload{min-width:0}
+ .resume-photo-upload input[type=file]{width:100%;max-width:100%}
+}
